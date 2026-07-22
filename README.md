@@ -1,6 +1,6 @@
-﻿# Bank-Management-
+﻿# Banking Operations Simulator-
 
-This repository contains a basic bank management system developed as part of my learning and practice journey in programming. The project focuses on understanding how core programming concepts are applied to simulate simple banking operations.
+This repository contains a basic Banking Operations Simulator developed as part of my learning and practice journey in programming. The project focuses on understanding how core programming concepts are applied to simulate simple banking operations.
 
 📘 Project Overview
 
